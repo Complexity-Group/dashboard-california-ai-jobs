@@ -1,0 +1,31 @@
+measure,region,period,high_claims,low_claims,high_change,low_change,gap_change,usual_low,usual_high,status
+Potential exposure,California,September to November 2026,142266,166704,-8.5,-2.7,-6.0,-8.4,9.1,Within usual range
+Potential exposure,Bay-Peninsula,September to November 2026,14210,6416,-10.1,-8.4,-1.8,-20.8,26.2,Within usual range
+Potential exposure,Capital,September to November 2026,9363,12378,-4.3,-0.7,-3.6,-8.9,9.7,Within usual range
+Potential exposure,Coastal,September to November 2026,4076,13939,-9.9,0.2,-10.2,-10.0,11.1,Falling unusually fast
+Potential exposure,East Bay,September to November 2026,11177,5885,-8.1,-11.5,3.8,-16.1,19.2,Within usual range
+Potential exposure,Humboldt,September to November 2026,482,552,14.2,-9.2,25.8,-20.0,25.0,Rising unusually fast
+Potential exposure,Inland Empire,September to November 2026,14458,20422,-6.5,-5.0,-1.6,-6.1,6.5,Within usual range
+Potential exposure,Los Angeles,September to November 2026,40558,27176,-9.1,-7.1,-2.2,-12.3,14.0,Within usual range
+Potential exposure,Middle Sierra,September to November 2026,448,734,-11.3,8.4,-18.2,-21.5,27.3,Within usual range
+Potential exposure,North Bay,September to November 2026,4749,5663,-9.0,-2.0,-7.2,-11.9,13.5,Within usual range
+Potential exposure,North State,September to November 2026,2134,4332,-3.9,3.9,-7.5,-11.5,13.0,Within usual range
+Potential exposure,Orange,September to November 2026,10648,5338,-4.9,-3.7,-1.3,-11.7,13.3,Within usual range
+Potential exposure,San Joaquin Valley,September to November 2026,13866,46886,-9.6,2.9,-12.2,-8.8,9.7,Falling unusually fast
+Potential exposure,Southern Border,September to November 2026,13171,13327,-11.5,-7.9,-3.9,-11.9,13.5,Within usual range
+Potential exposure,Ventura,September to November 2026,2817,3360,-10.5,-2.6,-8.1,-12.0,13.7,Within usual range
+Observed AI use,California,September to November 2026,181470,68770,-7.1,-2.4,-4.9,-8.3,9.0,Within usual range
+Observed AI use,Bay-Peninsula,September to November 2026,15523,3862,-9.3,-5.7,-3.8,-18.4,22.6,Within usual range
+Observed AI use,Capital,September to November 2026,11776,4661,-4.9,-0.3,-4.6,-8.5,9.3,Within usual range
+Observed AI use,Coastal,September to November 2026,5114,2426,-9.5,4.0,-12.9,-12.3,14.0,Falling unusually fast
+Observed AI use,East Bay,September to November 2026,13109,3526,-7.9,-6.7,-1.3,-13.8,16.0,Within usual range
+Observed AI use,Humboldt,September to November 2026,625,311,3.6,-9.6,14.6,-17.3,20.9,Within usual range
+Observed AI use,Inland Empire,September to November 2026,19857,10168,-7.0,-2.2,-4.9,-10.2,11.4,Within usual range
+Observed AI use,Los Angeles,September to November 2026,55054,17316,-7.2,-4.2,-3.1,-9.1,10.1,Within usual range
+Observed AI use,Middle Sierra,September to November 2026,583,303,-11.1,2.7,-13.5,-20.8,26.2,Within usual range
+Observed AI use,North Bay,September to November 2026,5817,2322,-6.7,-1.9,-4.9,-8.7,9.6,Within usual range
+Observed AI use,North State,September to November 2026,3094,1898,-0.9,4.3,-5.0,-11.1,12.5,Within usual range
+Observed AI use,Orange,September to November 2026,12142,3207,-2.4,-1.4,-1.1,-13.7,15.8,Within usual range
+Observed AI use,San Joaquin Valley,September to November 2026,19322,11635,-7.4,-1.8,-5.8,-15.7,18.6,Within usual range
+Observed AI use,Southern Border,September to November 2026,15922,5902,-9.1,-0.8,-8.4,-11.5,12.9,Within usual range
+Observed AI use,Ventura,September to November 2026,3398,1165,-9.1,1.2,-10.2,-12.6,14.5,Within usual range

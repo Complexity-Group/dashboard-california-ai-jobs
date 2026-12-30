@@ -1,0 +1,391 @@
+region,quarter,young_exposed,young_all,older_exposed
+California,2019Q4,100.0,100.0,100.0
+California,2020Q1,100.0,99.5,100.4
+California,2020Q2,98.0,96.3,99.9
+California,2020Q3,93.3,91.1,99.3
+California,2020Q4,88.1,86.3,98.9
+California,2021Q1,83.8,82.3,99.1
+California,2021Q2,81.7,81.4,100.3
+California,2021Q3,82.6,82.8,102.0
+California,2021Q4,84.3,84.4,103.8
+California,2022Q1,86.1,86.0,105.3
+California,2022Q2,87.6,87.4,106.7
+California,2022Q3,89.1,88.6,107.8
+California,2022Q4,90.1,89.3,108.5
+California,2023Q1,89.7,89.4,108.7
+California,2023Q2,88.5,89.2,108.3
+California,2023Q3,86.3,89.0,107.5
+California,2023Q4,82.9,88.7,106.5
+California,2024Q1,80.1,88.7,105.8
+California,2024Q2,77.8,88.8,105.4
+California,2024Q3,75.8,88.9,105.4
+California,2024Q4,74.2,89.0,105.4
+California,2025Q1,72.9,89.2,105.3
+California,2025Q2,71.9,89.5,105.0
+California,2025Q3,71.6,90.1,104.7
+California,2025Q4,71.6,90.8,104.5
+California,2026Q1,72.2,91.7,104.5
+Bay-Peninsula,2019Q4,100.0,100.0,100.0
+Bay-Peninsula,2020Q1,100.8,99.9,101.2
+Bay-Peninsula,2020Q2,100.7,96.4,102.1
+Bay-Peninsula,2020Q3,97.6,90.2,102.8
+Bay-Peninsula,2020Q4,92.8,83.6,103.4
+Bay-Peninsula,2021Q1,88.4,77.7,104.2
+Bay-Peninsula,2021Q2,85.1,75.5,105.4
+Bay-Peninsula,2021Q3,83.9,76.1,107.0
+Bay-Peninsula,2021Q4,84.1,77.7,108.7
+Bay-Peninsula,2022Q1,85.2,79.5,110.6
+Bay-Peninsula,2022Q2,86.4,81.3,112.5
+Bay-Peninsula,2022Q3,89.2,83.4,114.3
+Bay-Peninsula,2022Q4,91.8,85.2,115.7
+Bay-Peninsula,2023Q1,92.2,85.9,116.3
+Bay-Peninsula,2023Q2,91.0,86.1,116.0
+Bay-Peninsula,2023Q3,87.6,85.3,114.8
+Bay-Peninsula,2023Q4,82.1,83.8,113.3
+Bay-Peninsula,2024Q1,78.1,82.9,112.2
+Bay-Peninsula,2024Q2,74.7,82.1,111.5
+Bay-Peninsula,2024Q3,71.6,81.5,111.1
+Bay-Peninsula,2024Q4,69.1,80.9,111.0
+Bay-Peninsula,2025Q1,66.7,80.3,110.7
+Bay-Peninsula,2025Q2,65.0,80.0,110.3
+Bay-Peninsula,2025Q3,64.4,80.1,110.1
+Bay-Peninsula,2025Q4,64.3,80.5,109.7
+Bay-Peninsula,2026Q1,65.1,81.3,109.6
+Capital,2019Q4,100.0,100.0,100.0
+Capital,2020Q1,99.5,99.5,99.6
+Capital,2020Q2,97.5,96.7,99.4
+Capital,2020Q3,92.5,92.2,99.0
+Capital,2020Q4,89.0,88.2,98.9
+Capital,2021Q1,86.6,84.9,99.3
+Capital,2021Q2,86.1,84.3,100.0
+Capital,2021Q3,88.1,85.5,101.2
+Capital,2021Q4,88.6,86.4,102.0
+Capital,2022Q1,88.4,87.2,102.8
+Capital,2022Q2,89.9,88.3,104.2
+Capital,2022Q3,92.3,89.0,105.5
+Capital,2022Q4,91.9,89.4,105.7
+Capital,2023Q1,91.1,89.6,105.5
+Capital,2023Q2,87.9,89.0,104.2
+Capital,2023Q3,84.3,88.8,103.3
+Capital,2023Q4,82.8,89.0,103.4
+Capital,2024Q1,81.3,89.3,103.3
+Capital,2024Q2,80.6,90.1,103.6
+Capital,2024Q3,79.3,90.9,103.0
+Capital,2024Q4,78.5,91.7,102.7
+Capital,2025Q1,78.4,92.3,102.6
+Capital,2025Q2,78.2,93.0,102.2
+Capital,2025Q3,78.4,94.0,102.4
+Capital,2025Q4,78.6,94.9,102.7
+Capital,2026Q1,79.4,96.1,103.7
+Coastal,2019Q4,100.0,100.0,100.0
+Coastal,2020Q1,99.4,99.2,100.4
+Coastal,2020Q2,96.8,95.4,100.1
+Coastal,2020Q3,92.7,89.8,99.3
+Coastal,2020Q4,88.3,85.5,98.6
+Coastal,2021Q1,84.8,82.1,97.9
+Coastal,2021Q2,82.8,82.2,97.9
+Coastal,2021Q3,83.3,83.9,98.6
+Coastal,2021Q4,84.5,85.5,99.4
+Coastal,2022Q1,84.8,86.9,100.6
+Coastal,2022Q2,84.9,88.4,101.7
+Coastal,2022Q3,84.0,89.2,102.7
+Coastal,2022Q4,83.1,89.6,103.9
+Coastal,2023Q1,81.5,89.4,104.7
+Coastal,2023Q2,79.6,88.8,105.3
+Coastal,2023Q3,77.6,88.8,106.2
+Coastal,2023Q4,75.7,88.7,106.7
+Coastal,2024Q1,75.1,89.2,107.3
+Coastal,2024Q2,75.2,90.1,108.4
+Coastal,2024Q3,75.8,90.4,109.0
+Coastal,2024Q4,76.1,90.7,109.5
+Coastal,2025Q1,76.1,90.8,109.7
+Coastal,2025Q2,75.6,90.7,109.0
+Coastal,2025Q3,75.6,91.1,108.2
+Coastal,2025Q4,75.5,91.5,107.5
+Coastal,2026Q1,74.8,92.4,107.2
+East Bay,2019Q4,100.0,100.0,100.0
+East Bay,2020Q1,100.0,99.2,100.5
+East Bay,2020Q2,98.3,95.6,100.8
+East Bay,2020Q3,94.5,90.1,100.8
+East Bay,2020Q4,90.7,85.3,100.8
+East Bay,2021Q1,87.2,81.6,100.9
+East Bay,2021Q2,86.0,81.5,101.0
+East Bay,2021Q3,86.7,83.7,101.1
+East Bay,2021Q4,87.4,85.6,101.6
+East Bay,2022Q1,88.1,87.4,102.0
+East Bay,2022Q2,88.3,88.7,102.3
+East Bay,2022Q3,88.1,89.5,102.7
+East Bay,2022Q4,88.1,90.0,102.8
+East Bay,2023Q1,88.1,90.0,103.2
+East Bay,2023Q2,87.9,90.2,103.5
+East Bay,2023Q3,87.1,90.3,103.4
+East Bay,2023Q4,85.6,90.4,103.2
+East Bay,2024Q1,83.3,90.6,102.6
+East Bay,2024Q2,80.8,90.6,102.1
+East Bay,2024Q3,78.8,90.6,102.0
+East Bay,2024Q4,76.5,90.5,101.2
+East Bay,2025Q1,74.8,90.3,100.2
+East Bay,2025Q2,73.6,90.3,99.2
+East Bay,2025Q3,72.8,90.6,97.8
+East Bay,2025Q4,72.2,91.2,97.1
+East Bay,2026Q1,71.9,92.2,96.4
+Humboldt,2019Q4,,100.0,
+Humboldt,2020Q1,,99.7,
+Humboldt,2020Q2,,95.8,
+Humboldt,2020Q3,,90.4,
+Humboldt,2020Q4,,85.9,
+Humboldt,2021Q1,,81.1,
+Humboldt,2021Q2,,79.9,
+Humboldt,2021Q3,,81.7,
+Humboldt,2021Q4,,82.7,
+Humboldt,2022Q1,,83.5,
+Humboldt,2022Q2,,83.5,
+Humboldt,2022Q3,,82.9,
+Humboldt,2022Q4,,81.8,
+Humboldt,2023Q1,,80.6,
+Humboldt,2023Q2,,79.1,
+Humboldt,2023Q3,,78.0,
+Humboldt,2023Q4,,77.5,
+Humboldt,2024Q1,,77.9,
+Humboldt,2024Q2,,77.7,
+Humboldt,2024Q3,,76.6,
+Humboldt,2024Q4,,75.7,
+Humboldt,2025Q1,,75.5,
+Humboldt,2025Q2,,76.2,
+Humboldt,2025Q3,,77.1,
+Humboldt,2025Q4,,77.8,
+Humboldt,2026Q1,,78.4,
+Inland Empire,2019Q4,100.0,100.0,100.0
+Inland Empire,2020Q1,98.5,99.7,100.3
+Inland Empire,2020Q2,94.4,97.6,100.0
+Inland Empire,2020Q3,88.3,94.4,99.4
+Inland Empire,2020Q4,82.7,91.8,99.0
+Inland Empire,2021Q1,77.7,90.1,98.9
+Inland Empire,2021Q2,76.1,90.4,99.9
+Inland Empire,2021Q3,77.7,91.9,101.5
+Inland Empire,2021Q4,79.4,93.3,103.4
+Inland Empire,2022Q1,80.6,94.6,105.3
+Inland Empire,2022Q2,80.8,95.8,106.9
+Inland Empire,2022Q3,80.8,96.6,108.1
+Inland Empire,2022Q4,81.0,97.0,108.9
+Inland Empire,2023Q1,81.2,96.4,108.9
+Inland Empire,2023Q2,81.4,95.8,108.7
+Inland Empire,2023Q3,81.0,95.6,108.6
+Inland Empire,2023Q4,80.5,95.5,108.5
+Inland Empire,2024Q1,80.4,96.1,108.9
+Inland Empire,2024Q2,80.2,96.7,109.3
+Inland Empire,2024Q3,79.6,97.2,109.8
+Inland Empire,2024Q4,78.7,97.9,109.8
+Inland Empire,2025Q1,77.7,98.8,109.5
+Inland Empire,2025Q2,76.9,99.7,109.1
+Inland Empire,2025Q3,77.1,101.0,109.0
+Inland Empire,2025Q4,77.7,101.8,109.6
+Inland Empire,2026Q1,78.8,102.6,110.3
+Los Angeles,2019Q4,100.0,100.0,100.0
+Los Angeles,2020Q1,99.7,99.4,100.0
+Los Angeles,2020Q2,96.4,95.6,98.1
+Los Angeles,2020Q3,89.7,89.7,96.2
+Los Angeles,2020Q4,82.5,83.9,94.7
+Los Angeles,2021Q1,76.5,78.8,94.5
+Los Angeles,2021Q2,74.3,77.4,96.3
+Los Angeles,2021Q3,76.1,78.7,98.9
+Los Angeles,2021Q4,79.1,80.6,101.3
+Los Angeles,2022Q1,82.4,82.3,103.1
+Los Angeles,2022Q2,84.9,83.8,104.7
+Los Angeles,2022Q3,86.8,84.9,105.7
+Los Angeles,2022Q4,88.0,85.6,106.4
+Los Angeles,2023Q1,87.8,85.6,107.0
+Los Angeles,2023Q2,87.0,85.6,106.9
+Los Angeles,2023Q3,84.9,85.4,105.8
+Los Angeles,2023Q4,81.2,84.9,104.6
+Los Angeles,2024Q1,77.8,84.8,103.3
+Los Angeles,2024Q2,75.3,84.7,102.6
+Los Angeles,2024Q3,73.4,84.6,102.8
+Los Angeles,2024Q4,72.1,84.6,103.1
+Los Angeles,2025Q1,71.0,84.6,102.9
+Los Angeles,2025Q2,69.9,84.6,102.3
+Los Angeles,2025Q3,69.5,85.0,101.6
+Los Angeles,2025Q4,69.3,85.5,101.4
+Los Angeles,2026Q1,69.7,86.3,101.0
+Middle Sierra,2019Q4,,100.0,
+Middle Sierra,2020Q1,,101.3,
+Middle Sierra,2020Q2,,98.5,
+Middle Sierra,2020Q3,,93.5,
+Middle Sierra,2020Q4,,89.3,
+Middle Sierra,2021Q1,,85.2,
+Middle Sierra,2021Q2,,85.4,
+Middle Sierra,2021Q3,,87.2,
+Middle Sierra,2021Q4,,87.6,
+Middle Sierra,2022Q1,,86.4,
+Middle Sierra,2022Q2,,85.9,
+Middle Sierra,2022Q3,,85.2,
+Middle Sierra,2022Q4,,85.5,
+Middle Sierra,2023Q1,,86.0,
+Middle Sierra,2023Q2,,85.7,
+Middle Sierra,2023Q3,,85.9,
+Middle Sierra,2023Q4,,85.9,
+Middle Sierra,2024Q1,,85.6,
+Middle Sierra,2024Q2,,85.1,
+Middle Sierra,2024Q3,,85.3,
+Middle Sierra,2024Q4,,84.9,
+Middle Sierra,2025Q1,,85.7,
+Middle Sierra,2025Q2,,87.2,
+Middle Sierra,2025Q3,,89.3,
+Middle Sierra,2025Q4,,90.5,
+Middle Sierra,2026Q1,,91.4,
+North Bay,2019Q4,100.0,100.0,100.0
+North Bay,2020Q1,99.2,99.2,100.0
+North Bay,2020Q2,97.1,95.8,99.6
+North Bay,2020Q3,92.7,90.4,98.7
+North Bay,2020Q4,88.7,85.6,98.0
+North Bay,2021Q1,85.4,81.7,98.1
+North Bay,2021Q2,84.0,80.8,98.6
+North Bay,2021Q3,84.5,82.1,100.2
+North Bay,2021Q4,84.7,83.0,102.0
+North Bay,2022Q1,84.0,83.8,103.0
+North Bay,2022Q2,83.0,84.7,104.2
+North Bay,2022Q3,82.4,85.4,104.6
+North Bay,2022Q4,81.9,85.9,104.7
+North Bay,2023Q1,81.2,85.9,104.3
+North Bay,2023Q2,80.1,85.9,103.7
+North Bay,2023Q3,78.2,85.8,103.1
+North Bay,2023Q4,76.3,85.8,102.6
+North Bay,2024Q1,75.1,86.2,102.9
+North Bay,2024Q2,73.9,86.4,103.4
+North Bay,2024Q3,73.3,86.8,103.9
+North Bay,2024Q4,73.2,87.2,104.6
+North Bay,2025Q1,72.6,87.7,105.0
+North Bay,2025Q2,72.4,88.2,104.8
+North Bay,2025Q3,72.6,89.0,104.8
+North Bay,2025Q4,72.6,89.6,104.8
+North Bay,2026Q1,73.4,90.3,105.0
+North State,2019Q4,100.0,100.0,100.0
+North State,2020Q1,98.9,99.1,99.5
+North State,2020Q2,97.8,95.8,98.1
+North State,2020Q3,96.1,91.6,97.0
+North State,2020Q4,96.3,88.4,96.8
+North State,2021Q1,96.7,85.8,96.7
+North State,2021Q2,97.9,86.1,97.7
+North State,2021Q3,100.4,87.2,98.9
+North State,2021Q4,101.1,87.6,99.9
+North State,2022Q1,101.1,88.1,101.2
+North State,2022Q2,99.7,88.1,102.2
+North State,2022Q3,98.8,87.8,102.8
+North State,2022Q4,100.0,87.2,103.2
+North State,2023Q1,101.0,86.1,104.8
+North State,2023Q2,102.3,85.2,105.5
+North State,2023Q3,99.8,84.5,105.9
+North State,2023Q4,96.2,84.4,105.8
+North State,2024Q1,92.0,84.9,103.4
+North State,2024Q2,86.7,85.2,101.8
+North State,2024Q3,84.9,85.9,100.8
+North State,2024Q4,83.8,86.3,100.4
+North State,2025Q1,84.3,86.4,100.8
+North State,2025Q2,86.1,87.0,101.7
+North State,2025Q3,88.2,88.1,102.9
+North State,2025Q4,90.0,89.3,104.4
+North State,2026Q1,92.9,90.4,106.6
+Orange,2019Q4,100.0,100.0,100.0
+Orange,2020Q1,100.2,99.6,100.6
+Orange,2020Q2,98.8,96.4,101.0
+Orange,2020Q3,95.3,90.4,101.0
+Orange,2020Q4,91.6,85.2,101.1
+Orange,2021Q1,88.4,80.6,101.3
+Orange,2021Q2,87.1,79.0,102.3
+Orange,2021Q3,88.9,81.0,103.8
+Orange,2021Q4,91.2,83.0,105.2
+Orange,2022Q1,92.9,84.8,106.4
+Orange,2022Q2,94.1,86.7,107.4
+Orange,2022Q3,94.2,87.9,107.5
+Orange,2022Q4,93.2,88.6,107.2
+Orange,2023Q1,91.6,89.0,106.0
+Orange,2023Q2,89.6,89.1,104.6
+Orange,2023Q3,87.9,88.9,103.9
+Orange,2023Q4,85.9,88.6,103.6
+Orange,2024Q1,84.2,88.4,103.8
+Orange,2024Q2,82.7,88.4,104.1
+Orange,2024Q3,81.4,88.7,104.1
+Orange,2024Q4,80.2,89.0,104.4
+Orange,2025Q1,79.2,89.3,104.5
+Orange,2025Q2,78.8,89.3,104.6
+Orange,2025Q3,78.9,89.8,104.7
+Orange,2025Q4,79.3,90.4,104.7
+Orange,2026Q1,80.1,91.2,105.1
+San Joaquin Valley,2019Q4,100.0,100.0,100.0
+San Joaquin Valley,2020Q1,99.0,99.7,100.0
+San Joaquin Valley,2020Q2,96.5,98.0,99.3
+San Joaquin Valley,2020Q3,92.3,95.1,98.6
+San Joaquin Valley,2020Q4,88.3,92.7,97.8
+San Joaquin Valley,2021Q1,85.1,90.9,97.7
+San Joaquin Valley,2021Q2,84.2,91.0,98.2
+San Joaquin Valley,2021Q3,86.0,92.0,99.3
+San Joaquin Valley,2021Q4,87.3,93.0,100.5
+San Joaquin Valley,2022Q1,88.7,94.4,101.5
+San Joaquin Valley,2022Q2,90.2,95.7,102.8
+San Joaquin Valley,2022Q3,90.9,96.7,104.2
+San Joaquin Valley,2022Q4,91.1,97.4,105.2
+San Joaquin Valley,2023Q1,90.1,97.1,104.1
+San Joaquin Valley,2023Q2,88.3,96.7,102.3
+San Joaquin Valley,2023Q3,87.1,96.6,101.8
+San Joaquin Valley,2023Q4,86.1,96.6,100.2
+San Joaquin Valley,2024Q1,85.6,97.0,100.0
+San Joaquin Valley,2024Q2,85.8,97.6,100.1
+San Joaquin Valley,2024Q3,85.4,97.9,99.1
+San Joaquin Valley,2024Q4,85.3,98.3,100.5
+San Joaquin Valley,2025Q1,85.5,98.9,102.1
+San Joaquin Valley,2025Q2,85.4,99.9,103.8
+San Joaquin Valley,2025Q3,85.9,101.1,105.6
+San Joaquin Valley,2025Q4,86.4,102.4,106.1
+San Joaquin Valley,2026Q1,87.0,103.8,106.3
+Southern Border,2019Q4,100.0,100.0,100.0
+Southern Border,2020Q1,99.5,99.6,100.1
+Southern Border,2020Q2,97.9,96.2,100.0
+Southern Border,2020Q3,93.7,90.7,99.6
+Southern Border,2020Q4,89.9,85.9,99.6
+Southern Border,2021Q1,87.1,81.8,99.9
+Southern Border,2021Q2,86.0,81.4,100.9
+Southern Border,2021Q3,87.7,83.3,102.5
+Southern Border,2021Q4,89.9,85.5,104.2
+Southern Border,2022Q1,92.4,87.4,105.8
+Southern Border,2022Q2,94.1,89.1,107.0
+Southern Border,2022Q3,95.8,90.6,107.9
+Southern Border,2022Q4,96.2,91.7,108.2
+Southern Border,2023Q1,95.3,92.0,108.0
+Southern Border,2023Q2,93.8,92.1,107.6
+Southern Border,2023Q3,91.7,92.2,107.1
+Southern Border,2023Q4,88.8,91.9,106.5
+Southern Border,2024Q1,86.0,91.8,106.2
+Southern Border,2024Q2,83.1,91.8,105.8
+Southern Border,2024Q3,80.7,91.9,105.6
+Southern Border,2024Q4,78.7,91.8,105.5
+Southern Border,2025Q1,77.5,92.3,105.4
+Southern Border,2025Q2,77.0,92.8,105.9
+Southern Border,2025Q3,76.7,93.4,106.3
+Southern Border,2025Q4,76.3,94.4,106.8
+Southern Border,2026Q1,76.4,95.3,107.3
+Ventura,2019Q4,100.0,100.0,100.0
+Ventura,2020Q1,100.8,99.4,100.0
+Ventura,2020Q2,97.0,96.3,99.8
+Ventura,2020Q3,92.0,91.7,99.3
+Ventura,2020Q4,88.5,87.3,99.4
+Ventura,2021Q1,84.4,83.4,99.5
+Ventura,2021Q2,85.1,82.4,100.2
+Ventura,2021Q3,87.9,83.3,101.2
+Ventura,2021Q4,89.9,84.5,102.0
+Ventura,2022Q1,91.2,85.4,102.5
+Ventura,2022Q2,90.9,86.5,103.4
+Ventura,2022Q3,88.8,86.8,103.3
+Ventura,2022Q4,85.8,86.9,103.4
+Ventura,2023Q1,83.4,87.0,104.2
+Ventura,2023Q2,81.1,86.6,104.1
+Ventura,2023Q3,79.0,86.7,104.6
+Ventura,2023Q4,77.8,86.8,104.7
+Ventura,2024Q1,75.8,86.8,104.1
+Ventura,2024Q2,74.7,87.3,104.2
+Ventura,2024Q3,74.3,87.7,104.3
+Ventura,2024Q4,73.9,88.1,104.7
+Ventura,2025Q1,73.9,88.7,105.1
+Ventura,2025Q2,74.0,89.2,105.2
+Ventura,2025Q3,74.5,89.7,105.3
+Ventura,2025Q4,75.3,90.7,105.4
+Ventura,2026Q1,76.6,91.8,105.7

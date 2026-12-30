@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dashboard, please cite it and its two data sources."
+type: software
+title: "California AI and Jobs Monitor"
+authors:
+  - name: "Complexity Group"
+license: GPL-3.0-only
+date-released: 2026-12-30
+url: "https://www.complexitygroup.org/dashboard-california-ai-jobs/"
+repository-code: "https://github.com/Complexity-Group/dashboard-california-ai-jobs"
+references:
+  - type: data
+    title: "California AI-Unemployment Tracker"
+    authors:
+      - name: "California Policy Lab"
+      - name: "California Employment Development Department"
+    year: 2026
+    url: "https://capolicylab.org/california-ai-unemployment-tracker/"
+  - type: data
+    title: "Quarterly Workforce Indicators"
+    authors:
+      - name: "U.S. Census Bureau"
+    year: 2026
+    url: "https://lehd.ces.census.gov/data/"
