@@ -94,3 +94,4 @@ nav a:hover{background:#e0dcd2;color:var(--ink)}nav a:focus-visible{outline-offs
 footer dd ul{margin:0 0 14px;padding-left:18px;max-width:76ch}footer dd li{margin-bottom:8px}
 @media(min-width:1001px){.tblwrap th[scope=row],.tblwrap td.l{white-space:nowrap}}
 @media(max-width:760px){.kpi .n{font-size:.92rem}}
+.tm>div{text-align:center}.team{justify-content:center}
