@@ -17,7 +17,7 @@ It describes what has happened. It does not forecast, and nothing in it shows th
 | `scripts/build_data.py` | Downloads the claims file and builds the four tables |
 | `scripts/regions.py` | Which counties make up each region |
 | `source/` | The California counts of employment by age that were extracted from the Census Bureau's files, and their version |
-| `team/` | Photo of the development team |
+| `team/` | Images of the development team |
 | `CITATION.cff` | Citation details |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -52,6 +52,8 @@ The headline, the figures, and the charts follow the data. The notes at the bott
 
 **Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/)
 
+**AI Model:** [Opus 5.6](https://www.anthropic.com/) (Claude, made by Anthropic)
+
 ## How to cite
 
 > Complexity Group. (2026). *California AI and Jobs Monitor* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-ai-jobs/
@@ -62,4 +64,4 @@ During the preparation of this page, Complexity Group used Claude (Claude Opus 5
 
 ## License
 
-GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data, the team photo or the built-in typefaces, which remain under their own terms.
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the source data, the team photo, the Claude logo (a trademark of Anthropic) or the built-in typefaces, which remain under their own terms.
