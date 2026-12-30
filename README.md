@@ -1,6 +1,6 @@
 # California AI and Jobs Monitor
 
-**Dashboard address, once published:** https://www.complexitygroup.org/dashboard-california-ai-jobs/
+**Live dashboard:** https://www.complexitygroup.org/dashboard-california-ai-jobs/
 
 ## Overview
 
