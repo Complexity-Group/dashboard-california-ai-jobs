@@ -58,7 +58,7 @@ The headline, the figures, and the charts follow the data. The notes at the bott
 
 ## Research methods disclosure
 
-During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with choosing and processing the data, designing the page layout and charts, writing the code, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
 ## License
 
