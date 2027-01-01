@@ -12,8 +12,8 @@ It describes what has happened. It does not forecast, and nothing in it shows th
 
 | File | Contents |
 |---|---|
-| `index.html`, `app.js`, `styles.css` | The dashboard page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
-| `data/` | The four tables that the page reads |
+| `index.html`, `app.js`, `downloads.js`, `styles.css` | The dashboard page. `downloads.js` makes the Excel and ZIP files. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
+| `data/` | The four tables that the page reads. `sources.json` lists the sources, links and licenses of each one, and credits Complexity Group. Every download carries them: an Excel file on its first sheet, a ZIP file in `SOURCES.txt` |
 | `scripts/build_data.py` | Downloads the claims file and builds the four tables |
 | `scripts/regions.py` | Which counties make up each region |
 | `source/` | The California counts of employment by age that were extracted from the Census Bureau's files, and their version |
