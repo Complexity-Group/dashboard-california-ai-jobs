@@ -129,6 +129,15 @@ document.addEventListener('focusin', (e) => { const el = e.target.closest?.('[da
 document.addEventListener('focusout', () => { tip.style.opacity = 0; });
 let timer; addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(() => data && draw(), 150); });
 
+// ---- Downloads: an Excel file with the sources on its first sheet, or a ZIP with the CSV and its sources ----
+async function download(kind, name, csv) {
+  const get = async (file) => { const res = await fetch(`data/${file}`, { cache: 'no-cache' }); if (!res.ok) throw new Error(`${file}: ${res.status}`); return res; };
+  const all = await (await get('sources.json')).json(), { title, about, sources } = all.files[name];
+  Downloads.save(kind, name, csv ?? await (await get(name + '.csv')).text(), { title, page: all.page, cite: all.cite, license: all.license, about: [...about, ...all.about],
+    sources: sources.map((s) => [s.used_for, s.owner, s.source, s.link, s.license]) });
+}
+document.querySelectorAll('button.csv').forEach((b) => b.addEventListener('click', () => download(b.dataset.as, b.dataset.file).catch((e) => { console.error(e); $('#status').textContent = 'The download could not be made. Please try again.'; })));
+
 const files = ['claims_now', 'claims_series', 'young_now', 'young_series'];
 Promise.all(files.map(read)).then((all) => {
   data = Object.fromEntries(files.map((f, i) => [f, all[i]]));

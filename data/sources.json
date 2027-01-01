@@ -1,0 +1,84 @@
+{
+ "page": "https://www.complexitygroup.org/dashboard-california-ai-jobs/",
+ "cite": "Complexity Group. (2026). California AI and Jobs Monitor [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-ai-jobs/",
+ "license": "GNU General Public License v3.0, like the dashboard. The source data remain under their own terms.",
+ "about": [
+  "The changes, indexes and usual ranges are Complexity Group’s calculations."
+ ],
+ "files": {
+  "claims_now": {
+   "title": "Unemployment claims from jobs most and least exposed to AI, by California region, latest three months",
+   "about": [
+    "Changes are in percent from the same months a year earlier. usual_low and usual_high are the region’s usual range for gap_change."
+   ],
+   "sources": [
+    {
+     "used_for": "Unemployment claims by exposure of the occupation to AI, and the list of counties in each region",
+     "owner": "California Policy Lab and California Employment Development Department",
+     "source": "California AI-Unemployment Tracker",
+     "link": "https://capolicylab.org/california-ai-unemployment-tracker/",
+     "license": "Available for public use, as the publisher says. No license stated. Please cite Hyman, B., von Wachter, T., and others (2026), Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California, California Policy Lab"
+    }
+   ]
+  },
+  "claims_series": {
+   "title": "Unemployment claims from jobs most and least exposed to AI, by California region, monthly since 2019",
+   "about": [
+    "The same months of 2019 are 100. March 2020 to January 2022 is left out."
+   ],
+   "sources": [
+    {
+     "used_for": "Unemployment claims by exposure of the occupation to AI, and the list of counties in each region",
+     "owner": "California Policy Lab and California Employment Development Department",
+     "source": "California AI-Unemployment Tracker",
+     "link": "https://capolicylab.org/california-ai-unemployment-tracker/",
+     "license": "Available for public use, as the publisher says. No license stated. Please cite Hyman, B., von Wachter, T., and others (2026), Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California, California Policy Lab"
+    }
+   ]
+  },
+  "young_now": {
+   "title": "Employment of 22 to 24 year olds in industries with high exposure to AI, by California region, latest quarter",
+   "about": [
+    "Changes are in percent. Older workers are 45 to 54."
+   ],
+   "sources": [
+    {
+     "used_for": "Employment by age, industry and county",
+     "owner": "US Census Bureau",
+     "source": "Quarterly Workforce Indicators",
+     "link": "https://lehd.ces.census.gov/data/",
+     "license": "US government data, public domain in the United States"
+    },
+    {
+     "used_for": "The list of counties in each region",
+     "owner": "California Policy Lab and California Employment Development Department",
+     "source": "California AI-Unemployment Tracker",
+     "link": "https://capolicylab.org/california-ai-unemployment-tracker/",
+     "license": "Available for public use, as the publisher says. No license stated. Please cite Hyman, B., von Wachter, T., and others (2026), Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California, California Policy Lab"
+    }
+   ]
+  },
+  "young_series": {
+   "title": "Employment by age in industries with high exposure to AI, by California region, quarterly since 2019",
+   "about": [
+    "The fourth quarter of 2019 is 100. Young is ages 22 to 24 and older is 45 to 54."
+   ],
+   "sources": [
+    {
+     "used_for": "Employment by age, industry and county",
+     "owner": "US Census Bureau",
+     "source": "Quarterly Workforce Indicators",
+     "link": "https://lehd.ces.census.gov/data/",
+     "license": "US government data, public domain in the United States"
+    },
+    {
+     "used_for": "The list of counties in each region",
+     "owner": "California Policy Lab and California Employment Development Department",
+     "source": "California AI-Unemployment Tracker",
+     "link": "https://capolicylab.org/california-ai-unemployment-tracker/",
+     "license": "Available for public use, as the publisher says. No license stated. Please cite Hyman, B., von Wachter, T., and others (2026), Tracking AI-Related Job Loss Using Unemployment Insurance Claims Data in California, California Policy Lab"
+    }
+   ]
+  }
+ }
+}

@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg">
 <link rel="canonical" href="https://www.complexitygroup.org/dashboard-california-ai-jobs/">
 <meta name="description" content="Unemployment claims from jobs exposed to AI, and jobs held by young workers, in California and its 14 workforce regions.">
-<link rel="stylesheet" href="styles.css?v=20261230site">
+<link rel="stylesheet" href="styles.css?v=20270101dl">
 </head>
 <body>
 <a class="site-skip" href="#main">Skip to the page</a>
@@ -37,7 +37,7 @@
 </div>
 <section class="sec line" id="claims"><div class="hd"><p class="eyebrow"><b>04</b>Claims</p><h2>Claims by region</h2><p class="sub">How claims from high-exposure jobs changed over the year, relative to claims from low-exposure jobs. The band is that region’s usual range.</p><div class="key"><span><i class="dot" style="background:var(--high)"></i>Latest change</span><span><i class="band"></i>Usual range (90%)</span></div></div><div class="bd"><div class="chart" id="d-claims"></div><div class="tblwrap"><table id="t-claims"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 <section class="sec line" id="young"><div class="hd"><p class="eyebrow"><b>05</b>Young workers</p><h2>Young workers by region</h2><p class="sub">Change in jobs held by 22 to 24 year olds since late 2022, by where the job is.</p><div class="key"><span><i class="dot" style="background:var(--high)"></i>High-exposure industries</span><span><i class="dot" style="background:var(--low)"></i>All industries</span></div></div><div class="bd"><div class="chart" id="d-young"></div><div class="tblwrap"><table id="t-young"></table></div></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
-<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>06</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, as CSV files.</p></div><div class="bd"><div class="get"><a class="csv" href="data/claims_now.csv" download>Claims by region, latest</a><a class="csv" href="data/claims_series.csv" download>Claims by region, monthly since 2019</a><a class="csv" href="data/young_now.csv" download>Young workers by region, latest</a><a class="csv" href="data/young_series.csv" download>Employment by age and region, quarterly since 2019</a></div><p class="status" id="status" role="status">Loading data</p></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
+<section class="sec line" id="data"><div class="hd"><p class="eyebrow"><b>06</b>Data</p><h2>Download the figures</h2><p class="sub">Every figure on this page, with its sources, as Excel or CSV files.</p></div><div class="bd"><div class="get"><p>Claims by region, latest <button aria-label="Claims by region, latest, Excel file with sources" class="csv" data-as="xlsx" data-file="claims_now" type="button">Excel</button> <button aria-label="Claims by region, latest, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="claims_now" type="button">CSV (ZIP)</button></p><p>Claims by region, monthly since 2019 <button aria-label="Claims by region, monthly since 2019, Excel file with sources" class="csv" data-as="xlsx" data-file="claims_series" type="button">Excel</button> <button aria-label="Claims by region, monthly since 2019, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="claims_series" type="button">CSV (ZIP)</button></p><p>Young workers by region, latest <button aria-label="Young workers by region, latest, Excel file with sources" class="csv" data-as="xlsx" data-file="young_now" type="button">Excel</button> <button aria-label="Young workers by region, latest, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="young_now" type="button">CSV (ZIP)</button></p><p>Employment by age and region, quarterly since 2019 <button aria-label="Employment by age and region, quarterly since 2019, Excel file with sources" class="csv" data-as="xlsx" data-file="young_series" type="button">Excel</button> <button aria-label="Employment by age and region, quarterly since 2019, CSV and sources in a ZIP file" class="csv" data-as="zip" data-file="young_series" type="button">CSV (ZIP)</button></p></div><p class="status" id="status" role="status">Loading data</p></div><a class="up" href="#top">Back to top <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 11V1M2 5L6 1L10 5"/></svg></a></section>
 </div>
 <div class="end line"></div>
 </main>
@@ -78,7 +78,8 @@
 <script>document.querySelector(".cgf-year").textContent=Math.max(2026,new Date().getFullYear())</script>
 <div id="tip" role="tooltip"></div>
 <noscript>This page needs JavaScript.</noscript>
-<script src="app.js"></script>
+<script src="downloads.js?v=20270101"></script>
+<script src="app.js?v=20270101dl"></script>
 <!-- Counts visits. The file is in the main site's repository. -->
 <script src="/analytics.js" async></script>
 </body>
