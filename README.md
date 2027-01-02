@@ -50,13 +50,13 @@ The headline, the figures, and the charts follow the data. The notes at the bott
 
 ## Dashboard Development Team
 
-**Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/)
+**Principal Investigator:** [Dr. Garry Sotnik](https://www.linkedin.com/in/garry-sotnik/), also shown with photo at the top of the page.
 
 ## How to cite
 
 > Complexity Group. (2026). *California AI and Jobs Monitor* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-ai-jobs/
 
-## Research methods disclosure
+## Acknowledgments
 
 Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
