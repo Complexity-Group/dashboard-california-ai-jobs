@@ -56,7 +56,7 @@ The headline, the figures, and the charts follow the data. The notes at the bott
 
 > Complexity Group. (2026). *California AI and Jobs Monitor* [Interactive dashboard]. https://www.complexitygroup.org/dashboard-california-ai-jobs/
 
-## Acknowledgments
+## Acknowledgements
 
 Complexity Group used Claude (Opus 5.6, Anthropic) to create this dashboard.
 
